@@ -1,0 +1,25 @@
+# Entorno Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# Artefactos de entrenamiento que genera CatBoost
+catboost_info/
+
+# Configuración local de editores y herramientas
+.claude/
+.vscode/
+.idea/
+
+# Archivos temporales de Office y del sistema
+~$*
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Variables de entorno (el proyecto no usa credenciales)
+.env
+.env.*

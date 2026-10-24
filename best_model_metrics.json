@@ -1,0 +1,7 @@
+{
+  "nombre": "CatBoost",
+  "roc_auc": 0.8728,
+  "pr_auc": 0.7262,
+  "f1": 0.6192,
+  "recall": 0.769
+}

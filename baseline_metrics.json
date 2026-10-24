@@ -1,0 +1,11 @@
+{
+  "modelo": "Regresi\u00f3n Log\u00edstica (baseline)",
+  "accuracy": 0.7135,
+  "precision": 0.38722826086956524,
+  "recall": 0.7002457002457002,
+  "f1_score": 0.49868766404199477,
+  "roc_auc": 0.7771376923919298,
+  "pr_auc": 0.46800741104681876,
+  "cv_roc_auc_mean": 0.7693143144385522,
+  "cv_roc_auc_std": 0.014491566752313346
+}
