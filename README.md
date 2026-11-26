@@ -1,5 +1,7 @@
 # PI M4 · Predicción de fuga de clientes bancarios (churn)
 
+**Notebooks con sus salidas (nbviewer):** [1 · EDA y regresión logística](https://nbviewer.org/github/cristianatrio/pi-m4-churn-bancario-CristianAtrio/blob/main/Notebooks/1_EDA_RegresionLogistica.ipynb) · [2 · Gradient boosting y optimización](https://nbviewer.org/github/cristianatrio/pi-m4-churn-bancario-CristianAtrio/blob/main/Notebooks/2_GradientBoosting_Optimizacion.ipynb) · [3 · Segmentación no supervisada](https://nbviewer.org/github/cristianatrio/pi-m4-churn-bancario-CristianAtrio/blob/main/Notebooks/3_AprendizajeNoSupervisado.ipynb) · [4 · Umbral por costo de negocio](https://nbviewer.org/github/cristianatrio/pi-m4-churn-bancario-CristianAtrio/blob/main/Notebooks/4_Extra_credit.ipynb)
+
 Proyecto Integrador del Módulo 4 de Data Science (Henry). Compara modelos de clasificación para anticipar
 qué clientes van a abandonar un banco, segmenta la cartera con aprendizaje no supervisado y ajusta el umbral
 de decisión según el costo de negocio.
